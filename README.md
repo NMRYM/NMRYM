@@ -7,7 +7,7 @@ whether that's a clean algorithm or a functional web app.
 - 👯 Looking to collaborate on open-source projects that solve real-world problems.
 - 💬 Ask me about **C, C++, Python, or HTML/CSS basics**.
 - 📫 Reach me at: nasmiya2006@gmail.com · [LinkedIn](www.linkedin.com/in/nasmiya-mariyam)
-- ⚡ Fun fact: I once spent 2 hours debugging — only to find a missing semicolon!
+
 
 ### 🛠 Tech Stack
 - **Languages:** C, C++, Python
