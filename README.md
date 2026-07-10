@@ -1,5 +1,5 @@
 ## Hi there, I'm Nasmiya Mariyam 👋
-I'm a first-year CS undergraduate who loves turning logic into working code — 
+I'm a Second-year CS undergraduate who loves turning logic into working code — 
 whether that's a clean algorithm or a functional web app.
 
 - 🔭 Currently improving my skills in web development and learning about Machine Learning.
